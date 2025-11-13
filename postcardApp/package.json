@@ -6,7 +6,7 @@
     "start": "node ./bin/www"
   },
   "dependencies": {
-    "cloudinary": "^1.18.1",
+    "cloudinary": "^2.7.0",
     "cors": "^2.8.5",
     "debug": "~2.6.9",
     "express": "^4.16.4",
